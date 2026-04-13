@@ -43,18 +43,21 @@ export default function Home() {
         </div>
 
         {/* Right Image */}
-        {/* <div className="flex justify-center">
+         <div className="flex justify-center">
           <Image
-            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
+            src="/photo.png"
             alt="developer"
-            width={500}
-            height={400}
+
+             width={500}
+             height={400}
             className="rounded-2xl shadow-xl"
           />
-        </div> */}
+        </div>
 
       </div>
 
     </main>
   );
 }
+
+
